@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base target="_top">
+  <style>
+    :root {
+      color-scheme: light;
+      --blue: #174a78;
+      --ink: #24313d;
+      --muted: #5d6b78;
+      --line: #dce3e9;
+      --bg: #f4f7fa;
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.65 Arial, Helvetica, sans-serif;
+    }
+    main { max-width: 960px; margin: 0 auto; }
+    article {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 8px 28px rgba(20,45,70,.06);
+    }
+    h1, h2 { color: var(--blue); line-height: 1.25; }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { font-size: 1.25rem; margin: 32px 0 10px; }
+    p, li { margin-top: 8px; }
+    .subtitle, .meta { color: var(--muted); }
+    .notice {
+      background: #f1f6fb;
+      border-left: 4px solid var(--blue);
+      padding: 14px 18px;
+      margin: 22px 0;
+    }
+    a { color: #145b91; }
+    footer { color: var(--muted); font-size: .9rem; margin-top: 28px; }
+    @media (max-width: 600px) {
+      body { padding: 12px 8px; }
+      article { padding: 22px 18px; }
+      h1 { font-size: 1.7rem; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      article { border: 0; box-shadow: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+<main>
+<article>
+  <header>
+    <p class="meta">PROPPI/UFF · Sistema de consulta</p>
+    <h1>Termos de Uso e Serviço</h1>
+    <p class="subtitle">Consulta de situação de auxílio financeiro ao estudante e ao pesquisador</p>
+    <p class="meta"><strong>Última atualização:</strong> 23 de dezembro de 2026</p>
+  </header>
+
+  <div class="notice">
+    Ao acessar ou utilizar o sistema, o usuário declara que leu estas condições e que utilizará a aplicação exclusivamente para consulta de informações administrativas relacionadas ao auxílio financeiro, respeitando a legislação e as normas institucionais aplicáveis.
+  </div>
+
+  <h2>1. Sobre o serviço</h2>
+  <p>O sistema é uma ferramenta de consulta de informações administrativas relacionadas a solicitações de auxílio financeiro vinculadas à Pró-Reitoria de Pesquisa, Pós-Graduação e Inovação da Universidade Federal Fluminense (PROPPI/UFF).</p>
+  <p>A aplicação consulta registros mantidos em planilha institucional do Google Sheets e apresenta informações relacionadas à solicitação, ao processo administrativo e à situação do pagamento, conforme os dados disponíveis na base.</p>
+  <p>O sistema tem finalidade informativa. Não substitui os sistemas oficiais da UFF, o processo administrativo no SEI, as manifestações das unidades responsáveis ou os atos administrativos competentes.</p>
+
+  <h2>2. Elegibilidade e identificação do usuário</h2>
+  <p>O acesso depende da identificação de um endereço de e-mail associado à sessão autenticada do Google e da existência de registros vinculados a esse endereço na base consultada.</p>
+  <p>O usuário deve utilizar sua própria Conta Google. Não deve compartilhar sua sessão, credenciais, dispositivo desbloqueado ou resultados de consulta com pessoas não autorizadas.</p>
+  <p>A identificação por e-mail não equivale, por si só, à comprovação de todos os requisitos administrativos para concessão ou pagamento do auxílio. A elegibilidade e a regularidade da solicitação são verificadas pelas unidades competentes da UFF.</p>
+
+  <h2>3. Regras de consulta e visualização</h2>
+  <p>O sistema utiliza o e-mail identificado na sessão para localizar registros associados ao campo de e-mail do aluno ou ao campo de e-mail do curso/coordenação.</p>
+  <p>Quando o endereço corresponde ao e-mail do aluno, são apresentados os registros associados àquele endereço. Quando corresponde ao e-mail do curso/coordenação, podem ser apresentados vários registros vinculados à coordenação. O filtro por nome disponibilizado nessa modalidade atua no navegador, após o recebimento dos resultados.</p>
+  <p>Por essa razão, usuários com acesso por e-mail de curso/coordenação devem tratar todos os registros exibidos como informações restritas, acessando-os somente quando necessário ao exercício de suas atribuições e evitando sua divulgação indevida.</p>
+  <p>As permissões efetivas dependem também da configuração de implantação do Apps Script, das permissões da planilha e dos serviços Google utilizados. A aplicação não deve ser considerada substituta de uma revisão institucional periódica dos controles de acesso.</p>
+
+  <h2>4. Uso permitido</h2>
+  <p>O usuário compromete-se a:</p>
+  <ul>
+    <li>utilizar o sistema somente para finalidades legítimas relacionadas ao acompanhamento administrativo do auxílio;</li>
+    <li>consultar apenas informações compatíveis com seu vínculo e suas atribuições;</li>
+    <li>manter sigilo sobre dados pessoais, financeiros e administrativos visualizados;</li>
+    <li>não compartilhar, publicar, comercializar ou utilizar os dados para finalidade incompatível com a finalidade institucional;</li>
+    <li>comunicar à unidade responsável eventual divergência, exposição indevida ou suspeita de acesso não autorizado;</li>
+    <li>respeitar a legislação de proteção de dados, as normas da UFF e as regras aplicáveis ao uso de recursos de tecnologia da informação.</li>
+  </ul>
+
+  <h2>5. Condutas proibidas</h2>
+  <p>É proibido:</p>
+  <ul>
+    <li>tentar acessar registros de pessoas ou unidades sem autorização;</li>
+    <li>utilizar contas de terceiros ou permitir que terceiros utilizem sua conta para consultar informações;</li>
+    <li>contornar controles de acesso, limites de consulta ou mecanismos de segurança;</li>
+    <li>automatizar consultas em volume ou frequência incompatíveis com o uso normal do serviço;</li>
+    <li>interferir no funcionamento, na disponibilidade ou na integridade da aplicação, da planilha ou dos serviços associados;</li>
+    <li>copiar ou divulgar dados pessoais ou financeiros sem fundamento funcional ou autorização adequada;</li>
+    <li>utilizar o sistema para assédio, fraude, discriminação, obtenção de vantagem indevida ou qualquer finalidade ilícita.</li>
+  </ul>
+
+  <h2>6. Informações exibidas e atualização</h2>
+  <p>As informações apresentadas refletem os dados existentes na planilha consultada no momento da pesquisa. A aplicação não realiza, por si só, a instrução do processo, a liquidação da despesa, a emissão de ordem bancária ou a efetivação do pagamento.</p>
+  <p>Podem existir diferenças entre a situação exibida e a situação mais recente dos sistemas administrativos ou financeiros oficiais, em razão do momento de atualização da base, de lançamentos pendentes ou de inconsistências cadastrais.</p>
+  <p>Datas, valores, status e demais informações devem ser interpretados como dados de acompanhamento. A indicação de prazo médio ou estimado, quando apresentada, não constitui promessa, garantia ou prazo vinculante de pagamento.</p>
+  <p>Em caso de divergência, ausência de informação ou dúvida sobre o andamento da solicitação, o usuário deverá procurar a unidade institucional responsável pelo processo ou pelo controle do auxílio.</p>
+
+  <h2>7. Assistente virtual informativo</h2>
+  <p>O assistente virtual disponibilizado na aplicação utiliza respostas previamente definidas no código para orientar sobre dúvidas frequentes. Ele não realiza análise individual do processo, não consulta serviços externos de inteligência artificial e não profere decisões administrativas.</p>
+  <p>As respostas são meramente informativas e não substituem editais, normas, orientações oficiais, decisões administrativas ou manifestações das unidades competentes. Em caso de conflito, prevalecem as normas e orientações institucionais vigentes.</p>
+
+  <h2>8. Disponibilidade e limitações</h2>
+  <p>A aplicação é disponibilizada como ferramenta auxiliar e pode ficar temporariamente indisponível em razão de manutenção, falhas técnicas, indisponibilidade dos serviços Google, alterações na planilha ou outras circunstâncias operacionais.</p>
+  <p>O código implementa limitação de frequência de consultas por usuário, com referência a até 50 consultas em uma janela de 600 segundos. O mecanismo utiliza o CacheService do Google Apps Script e está sujeito às características e limitações desse serviço. A aplicação poderá recusar temporariamente novas consultas quando o limite for atingido.</p>
+  <p>Não há garantia de funcionamento ininterrupto, ausência de erros, atualização em tempo real ou disponibilidade permanente dos dados.</p>
+
+  <h2>9. Proteção de dados pessoais</h2>
+  <p>O tratamento de dados pessoais relacionado ao uso do sistema é descrito na Política de Privacidade da aplicação e deve observar a Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD), as normas institucionais da UFF e as demais regras aplicáveis.</p>
+  <p>O usuário deve consultar a Política de Privacidade para obter informações sobre categorias de dados, finalidades, compartilhamento, retenção e exercício de direitos dos titulares.</p>
+
+  <h2>10. Propriedade intelectual e licença do software</h2>
+  <p>O código-fonte do projeto contém atribuição de autoria e referência à licença MIT, acompanhada de cláusula de atribuição adicional. A utilização, cópia, modificação ou redistribuição do código deve respeitar integralmente os termos da licença aplicável e preservar os avisos de direitos autorais e atribuição exigidos.</p>
+  <p>Estes Termos de Uso não substituem, modificam ou ampliam a licença do código-fonte, nem concedem autorização para uso de marcas, símbolos ou conteúdos institucionais da UFF fora das permissões aplicáveis.</p>
+
+  <h2>11. Suspensão ou restrição de uso</h2>
+  <p>O acesso poderá ser temporariamente limitado ou interrompido por razões técnicas, de segurança, manutenção, alteração de permissões ou determinação da unidade institucional competente.</p>
+  <p>O uso incompatível com estes Termos ou com as normas institucionais poderá ser comunicado às unidades responsáveis para avaliação e adoção das providências cabíveis, respeitados os procedimentos aplicáveis.</p>
+
+  <h2>12. Responsabilidades do usuário</h2>
+  <p>O usuário é responsável por utilizar o sistema de forma adequada, proteger sua conta e dispositivo, preservar o sigilo das informações acessadas e comunicar eventuais incidentes ou inconsistências.</p>
+  <p>O usuário não deve tomar decisões administrativas, financeiras ou acadêmicas exclusivamente com base em uma informação isolada exibida pela aplicação, sem observar os registros e orientações oficiais pertinentes.</p>
+
+  <h2>13. Alterações destes Termos</h2>
+  <p>Estes Termos poderão ser atualizados para refletir alterações no funcionamento do sistema, nas regras institucionais ou na legislação aplicável. A versão vigente deverá ser disponibilizada aos usuários, com indicação da data de atualização.</p>
+
+  <h2>14. Legislação e disposições finais</h2>
+  <p>Aplicam-se a legislação brasileira, especialmente a Lei nº 13.709/2018 (LGPD), a Lei nº 12.527/2011 (Lei de Acesso à Informação), as normas de processo administrativo e gestão documental pertinentes e os regulamentos institucionais da UFF.</p>
+  <p>Estes Termos devem ser interpretados em conjunto com a Política de Privacidade e com as normas institucionais aplicáveis. Eventuais situações não previstas serão encaminhadas às unidades competentes da UFF.</p>
+
+  <footer>
+    <p><strong>Documento institucional:</strong> esta minuta foi elaborada com base no código-fonte disponibilizado para análise. Antes da publicação, a UFF deve validar a unidade responsável pelo serviço, os canais oficiais de atendimento, a política de segurança e as condições institucionais de uso.</p>
+  </footer>
+</article>
+</main>
+</body>
+</html>
